@@ -4,16 +4,16 @@ This repo contains the interface work and mini projects I have done to improve m
 
 ## Projects
 
-| Preview | Project Name | Used Techs | Link |
+| Preview | Project Name | Used Techs | Live Demo |
 | :--- | :--- | :--- | :--- |
-| <img src="./TinDog Project/Screenshot_1.png" width="200" height="200"> | **Tindog Project** | HTML, CSS (Bootstrap, Flexbox, Responsive) | [See](https://github.com/faadw/html-css-playground/tree/main/TinDog%20Project) |
-| <img src="./Bootstrap Components/Screenshot.png" width="200" height="200"> | **Bootstrap Components** | HTML, CSS (Bootstrap, Responsive) | [See](https://github.com/faadw/html-css-playground/tree/main/Bootstrap%20Components) |
-| <img src="./Web Design Agency Project/Screenshot_1.png" width="200" height="200"> | **Web Design Agency Project** | HTML, CSS (Responsive) | [See](https://github.com/faadw/html-css-playground/tree/main/Web%20Design%20Agency%20Project) |
-| <img src="./Motivation Meme Project/Screenshot.png" width="200" height="200"> | **Motivational Meme Project** | Google Font | [See](https://github.com/faadw/html-css-playground/tree/main/Motivation%20Meme%20Project) |
-| <img src="./Flexbox Pricing Table Project/Screenshot.png" width="200" height="200"> | **Flexbox Table Project** | HTML, CSS (Flexbox) | [See](https://github.com/faadw/html-css-playground/tree/main/Flexbox%20Pricing%20Table%20Project) |
-| <img src="./Mondrian Project/Screenshot.png" width="200" height="200"> | **Mondrian Project** | CSS | [See](https://github.com/faadw/html-css-playground/tree/main/Mondrian%20Project) |
-| <img src="./CSS Flag Project/Screenshot.png" width="200" height="200"> | **CSS Flag Project** | HTML, CSS | [See](https://github.com/faadw/html-css-playground/tree/main/CSS%20Flag%20Project) |
-| <img src="./CSS Selectors/Screenshot.png" width="200" height="200"> | **CSS Selectors** | HTML, CSS | [See](https://github.com/faadw/html-css-playground/tree/main/CSS%20Selectors) |
-| <img src="./HTML Porfolio Project/Screenshot_1.png" width="200" height="200"> | **HTML Porfolio Project** | HTML | [See](https://github.com/faadw/html-css-playground/tree/main/HTML%20Porfolio%20Project) |
-| <img src="./Birthday Invite Project/Screenshot.png" width="200" height="200"> | **Birthday Invite Project** | HTML | [See](https://github.com/faadw/html-css-playground/tree/main/Birthday%20Invite%20Project) |
-| <img src="./Movie Ranking Project/Screenshot.png" width="200" height="200"> | **Movie Ranking Project** | HTML | [See](https://github.com/faadw/html-css-playground/tree/main/Movie%20Ranking%20Project) |
+| <img src="./TinDog Project/Screenshot_1.png" width="200"> | **Tindog Project** | HTML, CSS (Bootstrap, Flexbox) | [Live Demo](https://faadw.github.io/html-css-playground/TinDog%20Project/) |
+| <img src="./Bootstrap Components/Screenshot.png" width="200"> | **Bootstrap Components** | HTML, CSS (Bootstrap) | [Live Demo](https://faadw.github.io/html-css-playground/Bootstrap%20Components/) |
+| <img src="./Web Design Agency Project/Screenshot_1.png" width="200"> | **Web Design Agency** | HTML, CSS (Responsive) | [Live Demo](https://faadw.github.io/html-css-playground/Web%20Design%20Agency%20Project/) |
+| <img src="./Motivation Meme Project/Screenshot.png" width="200"> | **Motivational Meme** | HTML, CSS, Google Fonts | [Live Demo](https://faadw.github.io/html-css-playground/Motivation%20Meme%20Project/) |
+| <img src="./Flexbox Pricing Table Project/Screenshot.png" width="200"> | **Flexbox Pricing Table** | HTML, CSS (Flexbox) | [Live Demo](https://faadw.github.io/html-css-playground/Flexbox%20Pricing%20Table%20Project/) |
+| <img src="./Mondrian Project/Screenshot.png" width="200"> | **Mondrian Art** | CSS Grid/Flex | [Live Demo](https://faadw.github.io/html-css-playground/Mondrian%20Project/) |
+| <img src="./CSS Flag Project/Screenshot.png" width="200"> | **CSS Flag** | HTML, CSS | [Live Demo](https://faadw.github.io/html-css-playground/CSS%20Flag%20Project/) |
+| <img src="./CSS Selectors/Screenshot.png" width="200"> | **CSS Selectors** | HTML, CSS | [Live Demo](https://faadw.github.io/html-css-playground/CSS%20Selectors/) |
+| <img src="./HTML Porfolio Project/Screenshot_1.png" width="200"> | **HTML Portfolio** | Pure HTML | [Live Demo](https://faadw.github.io/html-css-playground/HTML%20Porfolio%20Project/) |
+| <img src="./Birthday Invite Project/Screenshot.png" width="200"> | **Birthday Invite** | Pure HTML | [Live Demo](https://faadw.github.io/html-css-playground/Birthday%20Invite%20Project/) |
+| <img src="./Movie Ranking Project/Screenshot.png" width="200"> | **Movie Ranking** | Pure HTML | [Live Demo](https://faadw.github.io/html-css-playground/Movie%20Ranking%20Project/) |
